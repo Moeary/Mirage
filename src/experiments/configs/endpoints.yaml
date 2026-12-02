@@ -1,0 +1,9 @@
+endpoints:
+  - id: local_machine
+    observer_id: local
+    type: local_agent
+    enabled: false
+    location: null
+    targets: []
+count: 4
+timeout_ms: 1500

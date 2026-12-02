@@ -1,0 +1,26 @@
+{
+  "name": "full_override",
+  "simulation_only": true,
+  "delay_ms": 30.0,
+  "distribution": "uniform",
+  "low_ms": 0.0,
+  "high_ms": 50.0,
+  "mean_ms": 25.0,
+  "std_ms": 10.0,
+  "log_mu": 2.5,
+  "log_sigma": 0.4,
+  "default_rtt_ms": 100.0,
+  "overrides": {
+    "beijing": 75.0,
+    "shanghai": 80.0,
+    "guangzhou": 65.0,
+    "hongkong": 45.0,
+    "tokyo": 70.0,
+    "singapore": 10.0,
+    "los_angeles": 185.0
+  },
+  "target": null,
+  "use_vpn_reference": true,
+  "profile_override": false,
+  "steps": []
+}

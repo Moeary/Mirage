@@ -1,0 +1,128 @@
+schema_version: 1
+title: Synthetic Shenzhen / Singapore
+data_source: synthetic
+seed: 42
+client:
+  name: 深圳
+  lat: 22.5431
+  lon: 114.0579
+vpn:
+  name: 新加坡
+  lat: 1.3521
+  lon: 103.8198
+relay: null
+vps:
+- name: 北京
+  lat: 39.9042
+  lon: 116.4074
+  id: beijing
+  base_rtt_ms: 28.0
+  reference_rtt_ms: 65.0
+  route: direct
+  family: ipv4
+  path_stretch: 1.2
+  asymmetry_ms: 0
+  processing_ms: 2
+  jitter_ms: 0
+  noise_ms: 0
+- name: 上海
+  lat: 31.2304
+  lon: 121.4737
+  id: shanghai
+  base_rtt_ms: 20.0
+  reference_rtt_ms: 60.0
+  route: direct
+  family: ipv4
+  path_stretch: 1.2
+  asymmetry_ms: 0
+  processing_ms: 2
+  jitter_ms: 0
+  noise_ms: 0
+- name: 广州
+  lat: 23.1291
+  lon: 113.2644
+  id: guangzhou
+  base_rtt_ms: 5.0
+  reference_rtt_ms: 45.0
+  route: direct
+  family: ipv4
+  path_stretch: 1.2
+  asymmetry_ms: 0
+  processing_ms: 2
+  jitter_ms: 0
+  noise_ms: 0
+- name: 香港
+  lat: 22.3193
+  lon: 114.1694
+  id: hongkong
+  base_rtt_ms: 4.0
+  reference_rtt_ms: 40.0
+  route: direct
+  family: ipv4
+  path_stretch: 1.2
+  asymmetry_ms: 0
+  processing_ms: 2
+  jitter_ms: 0
+  noise_ms: 0
+- name: 东京
+  lat: 35.6762
+  lon: 139.6503
+  id: tokyo
+  base_rtt_ms: 55.0
+  reference_rtt_ms: 80.0
+  route: direct
+  family: ipv4
+  path_stretch: 1.2
+  asymmetry_ms: 0
+  processing_ms: 2
+  jitter_ms: 0
+  noise_ms: 0
+- name: 新加坡
+  lat: 1.3521
+  lon: 103.8198
+  id: singapore
+  base_rtt_ms: 45.0
+  reference_rtt_ms: 3.0
+  route: direct
+  family: ipv4
+  path_stretch: 1.2
+  asymmetry_ms: 0
+  processing_ms: 2
+  jitter_ms: 0
+  noise_ms: 0
+- name: 洛杉矶
+  lat: 34.0522
+  lon: -118.2437
+  id: los_angeles
+  base_rtt_ms: 165.0
+  reference_rtt_ms: 180.0
+  route: direct
+  family: ipv4
+  path_stretch: 1.2
+  asymmetry_ms: 0
+  processing_ms: 2
+  jitter_ms: 0
+  noise_ms: 0
+strategy:
+  name: original
+  simulation_only: false
+  delay_ms: 30
+  distribution: uniform
+  low_ms: 0
+  high_ms: 50
+  mean_ms: 25
+  std_ms: 10
+  log_mu: 2.5
+  log_sigma: 0.4
+  default_rtt_ms: 100
+  overrides: {}
+  target: null
+  use_vpn_reference: true
+  profile_override: false
+  steps: []
+physical_mode: true
+propagation_km_per_ms: 200
+network_km_per_ms: 200
+samples: 8
+measurement_statistic: min
+region_depth: 5

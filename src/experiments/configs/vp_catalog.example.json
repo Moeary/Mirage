@@ -1,0 +1,7 @@
+{
+  "version": "documentation-only-v1",
+  "records": [
+    {"id":"manual_sg","cidr":"192.0.2.0/24","name":"Singapore example","lat":1.3521,"lon":103.8198,"country":"SG","city":"Singapore","asn":null,"source":"manual","verified":false,"data_version":"user-declared-v1","probe_type":"simulation"},
+    {"id":"unknown_ipv6","cidr":"2001:db8::/32","name":"Unknown IPv6 example","lat":null,"lon":null,"source":"manual","verified":false,"probe_type":"simulation"}
+  ]
+}

@@ -1,0 +1,7002 @@
+[
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 10366939.597410064,
+          "low": 10366939.597410064,
+          "high": 10366939.597410064,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 647.3933172327507,
+          "low": 647.3933172327507,
+          "high": 647.3933172327507,
+          "n": 3
+        },
+        "area_lower_km2": 9311912.377787089,
+        "area_upper_km2": 11421966.81703304,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 20.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 20.0,
+          "low": 20.0,
+          "high": 20.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 44522148.66809046,
+          "low": 44522148.66809046,
+          "high": 44522148.66809046,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2645.580208685507,
+          "low": 2645.580208685507,
+          "high": 2645.580208685507,
+          "n": 3
+        },
+        "area_lower_km2": 42332534.79916799,
+        "area_upper_km2": 46711762.53701293,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 40.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 18.60037128537378,
+          "low": 14.69950939233549,
+          "high": 22.50123317841207,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13688834.045206623,
+          "low": 5281463.368644141,
+          "high": 22096204.721769106,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1099.3497660369733,
+          "low": 514.1197068672526,
+          "high": 1684.5798252066938,
+          "n": 3
+        },
+        "area_lower_km2": 12494289.564846614,
+        "area_upper_km2": 14883378.525566628,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 43.25517681241721,
+          "low": 43.25517681241721,
+          "high": 43.25517681241721,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13836.422552432452,
+          "low": 13836.422552432447,
+          "high": 13836.422552432457,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1350.1937496336618,
+          "low": 1350.1937496336618,
+          "high": 1350.1937496336618,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 27672.845104864904,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 29.114423501119603,
+          "low": 29.114423501119603,
+          "high": 29.114423501119603,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 69123307.96631578,
+          "low": 69123307.96631578,
+          "high": 69123307.96631578,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 3633.408674370803,
+          "low": 3633.408674370803,
+          "high": 3633.408674370803,
+          "n": 3
+        },
+        "area_lower_km2": 66359482.56146733,
+        "area_upper_km2": 71887133.3711642,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "3vp_regional_clean",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 30.790879562637755,
+          "lon": 124.06701298436116,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 1",
+          "lat": 39.36426079108667,
+          "lon": 139.6431021855284,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 2",
+          "lat": 27.960298484032567,
+          "lon": 137.8636819818783,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 20.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 40.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 200.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 3,
+      "layout": "regional",
+      "family": "ipv4",
+      "outlier_count": 0,
+      "jitter_ms": 0,
+      "speed_km_per_ms": 200,
+      "delay_budget_ms": 20
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13726884.207225824,
+          "low": 11999726.609849608,
+          "high": 15454041.80460204,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 4927.906352890258,
+          "low": 4866.83051190075,
+          "high": 4988.982193879766,
+          "n": 3
+        },
+        "area_lower_km2": 12528880.621227711,
+        "area_upper_km2": 14924887.79322394,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 50.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 50.0,
+          "low": 50.0,
+          "high": 50.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 101063536.39339201,
+          "low": 97078199.10787737,
+          "high": 105048873.67890665,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 8928.213328766926,
+          "low": 8874.12135170317,
+          "high": 8982.305305830681,
+          "n": 3
+        },
+        "area_lower_km2": 97189338.07871084,
+        "area_upper_km2": 104937734.70807318,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 100.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 46.50092821343444,
+          "low": 36.74877348083873,
+          "high": 56.253082946030155,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 26239622.335475385,
+          "low": 4300694.252449628,
+          "high": 48178550.41850114,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 5668.624858303702,
+          "low": 4661.025829851305,
+          "high": 6676.223886756099,
+          "n": 3
+        },
+        "area_lower_km2": 24603465.368650228,
+        "area_upper_km2": 27875779.302300543,
+        "endpoint_containment_rate": 0.6666666666666666,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 42.03419170056076,
+          "low": 41.71636477306562,
+          "high": 42.3520186280559,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13836.422552432452,
+          "low": 13836.422552432447,
+          "high": 13836.422552432457,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1349.8510187595434,
+          "low": 1349.8510187595434,
+          "high": 1349.8510187595434,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 27672.845104864904,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 27.317212326942553,
+          "low": 27.054956473326975,
+          "high": 27.57946818055813,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 55006697.85719646,
+          "low": 55006697.85719646,
+          "high": 55006697.85719646,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 7175.224953771262,
+          "low": 7175.224953771262,
+          "high": 7175.224953771262,
+          "n": 3
+        },
+        "area_lower_km2": 52612996.755625606,
+        "area_upper_km2": 57400398.95876732,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "3vp_regional_noisy",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 30.790879562637755,
+          "lon": 124.06701298436116,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 1",
+          "lat": 39.36426079108667,
+          "lon": 139.6431021855284,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 2",
+          "lat": 27.960298484032567,
+          "lon": 137.8636819818783,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 50.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 100.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 150.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 3,
+      "layout": "regional",
+      "family": "ipv6",
+      "outlier_count": 1,
+      "jitter_ms": 3,
+      "speed_km_per_ms": 150,
+      "delay_budget_ms": 50
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 134660676.42112353,
+          "low": 126660066.87346576,
+          "high": 142661285.96878132,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 7297.8738470481685,
+          "low": 7068.105511104296,
+          "high": 7527.642182992041,
+          "n": 3
+        },
+        "area_lower_km2": 130385221.8524218,
+        "area_upper_km2": 138936130.98982525,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 50.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 50.0,
+          "low": 50.0,
+          "high": 50.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 330447208.57326585,
+          "low": 321010780.6895912,
+          "high": 339883636.4569405,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 11788.226759281946,
+          "low": 11617.089280668468,
+          "high": 11959.364237895425,
+          "n": 3
+        },
+        "area_lower_km2": 326186743.4623292,
+        "area_upper_km2": 334707673.68420243,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 100.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 46.50092821343444,
+          "low": 36.748773480838736,
+          "high": 56.25308294603015,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 175930112.75417277,
+          "low": 97858351.25379992,
+          "high": 254001874.25454563,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 8459.14889882214,
+          "low": 6537.957086319344,
+          "high": 10380.340711324938,
+          "n": 3
+        },
+        "area_lower_km2": 171292605.12868237,
+        "area_upper_km2": 180567620.37966314,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 10.100563192586884,
+          "low": 9.782736265091739,
+          "high": 10.41839012008203,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 11043.401481303203,
+          "low": 11043.401481303197,
+          "high": 11043.401481303208,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 0.0,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 9.073989636194773,
+          "low": 8.677435408997486,
+          "high": 9.47054386339206,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 195977935.99743703,
+          "low": 193755092.91233703,
+          "high": 198200779.08253703,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 9177.072736037691,
+          "low": 9126.985236518201,
+          "high": 9227.160235557181,
+          "n": 3
+        },
+        "area_lower_km2": 191193992.89993343,
+        "area_upper_km2": 200761879.09494066,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 2.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "3vp_global_noisy",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 8.410325905969735,
+          "lon": 10.256812261273012,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 1",
+          "lat": 31.823239908944878,
+          "lon": 112.20939612345853,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 2",
+          "lat": 1.1722222402030147,
+          "lon": 100.5622820632035,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 50.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 100.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 200.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 3,
+      "layout": "global",
+      "family": "ipv4",
+      "outlier_count": 3,
+      "jitter_ms": 3,
+      "speed_km_per_ms": 200,
+      "delay_budget_ms": 50
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 7727641.995533567,
+          "low": 7727641.995533567,
+          "high": 7727641.995533567,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1813.6465973529066,
+          "low": 1813.6465973529066,
+          "high": 1813.6465973529066,
+          "n": 3
+        },
+        "area_lower_km2": 6800601.684520592,
+        "area_upper_km2": 8654682.30654654,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 0.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 7727641.995533567,
+          "low": 7727641.995533567,
+          "high": 7727641.995533567,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1813.6465973529066,
+          "low": 1813.6465973529066,
+          "high": 1813.6465973529066,
+          "n": 3
+        },
+        "area_lower_km2": 6800601.684520592,
+        "area_upper_km2": 8654682.30654654,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 0.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 7727641.995533567,
+          "low": 7727641.995533567,
+          "high": 7727641.995533567,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1813.6465973529066,
+          "low": 1813.6465973529066,
+          "high": 1813.6465973529066,
+          "n": 3
+        },
+        "area_lower_km2": 6800601.684520592,
+        "area_upper_km2": 8654682.30654654,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 49.988214971110004,
+          "low": 49.988214971110004,
+          "high": 49.988214971110004,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13836.422552432492,
+          "low": 13836.422552432487,
+          "high": 13836.422552432497,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 11043.729694934105,
+          "low": 11043.729694934105,
+          "high": 11043.729694934105,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 27672.845104864984,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 9.811375037076013,
+          "low": 9.811375037076013,
+          "high": 9.811375037076013,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 40900465.06499115,
+          "low": 40900465.06499115,
+          "high": 40900465.06499115,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 4551.61175984412,
+          "low": 4551.61175984412,
+          "high": 4551.61175984412,
+          "n": 3
+        },
+        "area_lower_km2": 38928774.8512695,
+        "area_upper_km2": 42872155.2787128,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 2.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "3vp_global_clean",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 8.410325905969735,
+          "lon": 10.256812261273012,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 1",
+          "lat": 31.823239908944878,
+          "lon": 112.20939612345853,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 2",
+          "lat": 1.1722222402030147,
+          "lon": 100.5622820632035,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 0.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 0.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 250.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 3,
+      "layout": "global",
+      "family": "ipv6",
+      "outlier_count": 0,
+      "jitter_ms": 0,
+      "speed_km_per_ms": 250,
+      "delay_budget_ms": 0
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 2366028.256465955,
+          "low": 2366028.256465955,
+          "high": 2366028.256465955,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 960.348566041759,
+          "low": 960.348566041759,
+          "high": 960.348566041759,
+          "n": 3
+        },
+        "area_lower_km2": 1819489.5656448712,
+        "area_upper_km2": 2912566.9472870394,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 20.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 20.0,
+          "low": 20.0,
+          "high": 20.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 27340770.96360631,
+          "low": 27340770.96360631,
+          "high": 27340770.96360631,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 3487.350862794146,
+          "low": 3487.350862794146,
+          "high": 3487.350862794146,
+          "n": 3
+        },
+        "area_lower_km2": 25604299.933276016,
+        "area_upper_km2": 29077241.993936602,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 40.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 19.73838221259337,
+          "low": 15.806078578888284,
+          "high": 23.670685846298454,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 4277760.639127065,
+          "low": 2876899.1549517596,
+          "high": 5678622.123302371,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1434.3250787926297,
+          "low": 1224.5010573034626,
+          "high": 1644.1491002817968,
+          "n": 3
+        },
+        "area_lower_km2": 3551348.45512436,
+        "area_upper_km2": 5004172.82312977,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 57.96200720789358,
+          "low": 57.96200720789358,
+          "high": 57.96200720789358,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 17295.528190540605,
+          "low": 17295.528190540605,
+          "high": 17295.528190540605,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2764.52434697994,
+          "low": 2764.52434697994,
+          "high": 2764.52434697994,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 34591.05638108121,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 22.79212359801652,
+          "low": 22.79212359801652,
+          "high": 22.79212359801652,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 23684496.30412604,
+          "low": 23684496.30412604,
+          "high": 23684496.30412604,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 3708.08701184747,
+          "low": 3708.08701184747,
+          "high": 3708.08701184747,
+          "n": 3
+        },
+        "area_lower_km2": 22055257.5485771,
+        "area_upper_km2": 25313735.059674975,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "5vp_regional_clean",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 38.38108975891522,
+          "lon": 136.45178494157844,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 1",
+          "lat": 25.933124220326757,
+          "lon": 100.70487663063406,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 2",
+          "lat": 48.50833324215802,
+          "lon": 112.64126764836045,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 3",
+          "lat": 14.014919804829182,
+          "lon": 142.17675540562018,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 4",
+          "lat": 28.09157407634704,
+          "lon": 104.85820301338556,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 20.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 40.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 200.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 5,
+      "layout": "regional",
+      "family": "ipv4",
+      "outlier_count": 0,
+      "jitter_ms": 0,
+      "speed_km_per_ms": 200,
+      "delay_budget_ms": 20
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 309.135321107219,
+          "low": 64.8843480772176,
+          "high": 553.3862941372204,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 0.0,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 50.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 50.0,
+          "low": 50.0,
+          "high": 50.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 49774224.061951555,
+          "low": 48380628.89414773,
+          "high": 51167819.22975538,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 5172.121598909423,
+          "low": 5058.711246249682,
+          "high": 5285.5319515691635,
+          "n": 3
+        },
+        "area_lower_km2": 47373604.74910449,
+        "area_upper_km2": 52174843.374798626,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 100.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 49.34595553148343,
+          "low": 39.51519644722073,
+          "high": 59.176714615746135,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 2134268.1787127177,
+          "low": -498202.68310430506,
+          "high": 4766739.040529741,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1618.676979230493,
+          "low": 808.3079676746976,
+          "high": 2429.0459907862887,
+          "n": 3
+        },
+        "area_lower_km2": 1605025.0160821744,
+        "area_upper_km2": 2663511.341343261,
+        "endpoint_containment_rate": 0.6666666666666666,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 56.60064973305907,
+          "low": 55.636898601769246,
+          "high": 57.5644008643489,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 17295.528190540605,
+          "low": 17295.528190540605,
+          "high": 17295.528190540605,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2764.744877458222,
+          "low": 2764.744877458222,
+          "high": 2764.744877458222,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 34591.05638108121,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 21.085030485789652,
+          "low": 20.415870169245146,
+          "high": 21.754190802334158,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 7682673.622238156,
+          "low": 7682673.622238154,
+          "high": 7682673.622238159,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2616.2407976232726,
+          "low": 2616.2407976232726,
+          "high": 2616.2407976232726,
+          "n": 3
+        },
+        "area_lower_km2": 6731419.571758426,
+        "area_upper_km2": 8633927.672717888,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "5vp_regional_noisy",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 38.38108975891522,
+          "lon": 136.45178494157844,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 1",
+          "lat": 25.933124220326757,
+          "lon": 100.70487663063406,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 2",
+          "lat": 48.50833324215802,
+          "lon": 112.64126764836045,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 3",
+          "lat": 14.014919804829182,
+          "lon": 142.17675540562018,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 4",
+          "lat": 28.09157407634704,
+          "lon": 104.85820301338556,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 50.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 100.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 150.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 5,
+      "layout": "regional",
+      "family": "ipv6",
+      "outlier_count": 1,
+      "jitter_ms": 3,
+      "speed_km_per_ms": 150,
+      "delay_budget_ms": 50
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 77481660.22319716,
+          "low": 75523868.88866366,
+          "high": 79439451.55773066,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 9839.523723760538,
+          "low": 9699.955222519582,
+          "high": 9979.092225001494,
+          "n": 3
+        },
+        "area_lower_km2": 73957984.61317761,
+        "area_upper_km2": 81005335.83321668,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 50.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 50.0,
+          "low": 50.0,
+          "high": 50.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 304023100.60376674,
+          "low": 297788469.3694177,
+          "high": 310257731.83811575,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 12147.395503490357,
+          "low": 12115.735747302875,
+          "high": 12179.05525967784,
+          "n": 3
+        },
+        "area_lower_km2": 297785180.1030449,
+        "area_upper_km2": 310261021.10448855,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 100.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 49.34595553148342,
+          "low": 39.51519644722072,
+          "high": 59.17671461574612,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 117242926.49803622,
+          "low": 81536656.94520533,
+          "high": 152949196.0508671,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 10338.78925942919,
+          "low": 9270.095106284112,
+          "high": 11407.483412574267,
+          "n": 3
+        },
+        "area_lower_km2": 112923656.5912518,
+        "area_upper_km2": 121562196.40482067,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 2.9501903016774804,
+          "low": 2.52368461687334,
+          "high": 3.376695986481621,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2380.2130534769385,
+          "low": 2380.2130534769385,
+          "high": 2380.2130534769385,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 0.0,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 4.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 12.988425764754082,
+          "low": 12.50218301811796,
+          "high": 13.474668511390204,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 112328690.42149752,
+          "low": 105660192.53858593,
+          "high": 118997188.30440912,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 10185.397517115824,
+          "low": 10091.880237803214,
+          "high": 10278.914796428433,
+          "n": 3
+        },
+        "area_lower_km2": 108560571.346385,
+        "area_upper_km2": 116096809.49661005,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 1.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "5vp_global_noisy",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 28.921050010360823,
+          "lon": 91.32077416305884,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 1",
+          "lat": -3.9932484507802077,
+          "lon": -142.6589893267589,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 2",
+          "lat": 69.01971772053051,
+          "lon": -64.52988448345883,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 3",
+          "lat": -36.82242117913255,
+          "lon": 128.793308109514,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 4",
+          "lat": 1.5066046299382319,
+          "lon": -115.4735802760218,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 50.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 100.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 200.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 5,
+      "layout": "global",
+      "family": "ipv4",
+      "outlier_count": 3,
+      "jitter_ms": 3,
+      "speed_km_per_ms": 200,
+      "delay_budget_ms": 50
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 37022807.644671686,
+          "low": 37022807.644671686,
+          "high": 37022807.644671686,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 5872.090813853715,
+          "low": 5872.090813853715,
+          "high": 5872.090813853715,
+          "n": 3
+        },
+        "area_lower_km2": 35040740.11403571,
+        "area_upper_km2": 39004875.17530766,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 0.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 37022807.644671686,
+          "low": 37022807.644671686,
+          "high": 37022807.644671686,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 5872.090813853715,
+          "low": 5872.090813853715,
+          "high": 5872.090813853715,
+          "n": 3
+        },
+        "area_lower_km2": 35040740.11403571,
+        "area_upper_km2": 39004875.17530766,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 0.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 37022807.644671686,
+          "low": 37022807.644671686,
+          "high": 37022807.644671686,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 5872.090813853715,
+          "low": 5872.090813853715,
+          "high": 5872.090813853715,
+          "n": 3
+        },
+        "area_lower_km2": 35040740.11403571,
+        "area_upper_km2": 39004875.17530766,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 3.3286215350358304,
+          "low": 3.3286215350358304,
+          "high": 3.3286215350358304,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2380.6906260650776,
+          "low": 2380.6906260650776,
+          "high": 2380.6906260650776,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 0.0,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 4.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 14.3170876436226,
+          "low": 14.3170876436226,
+          "high": 14.3170876436226,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 61053214.51260951,
+          "low": 61053214.51260951,
+          "high": 61053214.51260951,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 7289.316666932736,
+          "low": 7289.316666932733,
+          "high": 7289.316666932738,
+          "n": 3
+        },
+        "area_lower_km2": 58486558.12913325,
+        "area_upper_km2": 63619870.89608578,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 1.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "5vp_global_clean",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 28.921050010360823,
+          "lon": 91.32077416305884,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 1",
+          "lat": -3.9932484507802077,
+          "lon": -142.6589893267589,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 2",
+          "lat": 69.01971772053051,
+          "lon": -64.52988448345883,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 3",
+          "lat": -36.82242117913255,
+          "lon": 128.793308109514,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 4",
+          "lat": 1.5066046299382319,
+          "lon": -115.4735802760218,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 0.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 0.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 250.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 5,
+      "layout": "global",
+      "family": "ipv6",
+      "outlier_count": 0,
+      "jitter_ms": 0,
+      "speed_km_per_ms": 250,
+      "delay_budget_ms": 0
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 1231441.6071664947,
+          "low": 1231441.6071664947,
+          "high": 1231441.6071664947,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 597.6438379443242,
+          "low": 597.6438379443242,
+          "high": 597.6438379443242,
+          "n": 3
+        },
+        "area_lower_km2": 864776.4095270331,
+        "area_upper_km2": 1598106.804805956,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 20.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 20.0,
+          "low": 20.0,
+          "high": 20.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 22134816.978253618,
+          "low": 22134816.978253618,
+          "high": 22134816.978253618,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 3212.7799281925213,
+          "low": 3212.7799281925213,
+          "high": 3212.7799281925213,
+          "n": 3
+        },
+        "area_lower_km2": 20623187.81440036,
+        "area_upper_km2": 23646446.142106876,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 40.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 19.456873044690212,
+          "low": 12.05358279396933,
+          "high": 26.860163295411095,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 2233429.207005149,
+          "low": 301301.325805292,
+          "high": 4165557.0882050064,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 981.5619071078972,
+          "low": 443.64059058495627,
+          "high": 1519.4832236308382,
+          "n": 3
+        },
+        "area_lower_km2": 1731858.8894794707,
+        "area_upper_km2": 2734999.5245308275,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 62.049709220207696,
+          "low": 62.049709220207674,
+          "high": 62.04970922020772,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13836.422552432452,
+          "low": 13836.422552432447,
+          "high": 13836.422552432457,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1672.8245068218637,
+          "low": 1672.8245068218637,
+          "high": 1672.8245068218637,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 27672.845104864904,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 20.602199527265025,
+          "low": 20.602199527265025,
+          "high": 20.602199527265025,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 12947432.403438797,
+          "low": 12947432.403438792,
+          "high": 12947432.403438803,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 3860.3365652647203,
+          "low": 3860.336565264719,
+          "high": 3860.3365652647217,
+          "n": 3
+        },
+        "area_lower_km2": 11809386.648501223,
+        "area_upper_km2": 14085478.158376366,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 1.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "10vp_regional_clean",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 32.70933296610948,
+          "lon": 126.58244625994105,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 1",
+          "lat": 28.379461063546785,
+          "lon": 95.35142478267345,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 2",
+          "lat": 29.76315766586569,
+          "lon": 148.25861377725874,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 3",
+          "lat": 22.91268633806078,
+          "lon": 95.87105723121562,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 4",
+          "lat": 15.968858575747198,
+          "lon": 147.05476630949528,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 5",
+          "lat": 45.32050888973676,
+          "lon": 121.05827877380294,
+          "id": "vp5",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 6",
+          "lat": 10.272062723695369,
+          "lon": 99.33442469107857,
+          "id": "vp6",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 7",
+          "lat": 49.22543922143584,
+          "lon": 98.54507708635397,
+          "id": "vp7",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 8",
+          "lat": 27.026746258094185,
+          "lon": 117.49537042961121,
+          "id": "vp8",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 9",
+          "lat": 39.42964324226896,
+          "lon": 98.9882948921967,
+          "id": "vp9",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 20.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 40.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 200.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 10,
+      "layout": "regional",
+      "family": "ipv4",
+      "outlier_count": 0,
+      "jitter_ms": 0,
+      "speed_km_per_ms": 200,
+      "delay_budget_ms": 20
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 133.72668340665425,
+          "low": 98.61689948882466,
+          "high": 168.83646732448383,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 0.0,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 50.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 50.0,
+          "low": 50.0,
+          "high": 50.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 41485053.917831406,
+          "low": 39630341.72717453,
+          "high": 43339766.108488284,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 4788.134711647716,
+          "low": 4641.905605424873,
+          "high": 4934.36381787056,
+          "n": 3
+        },
+        "area_lower_km2": 39350785.739118665,
+        "area_upper_km2": 43619322.09654414,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 100.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 48.642182611725524,
+          "low": 30.133956984923298,
+          "high": 67.15040823852775,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 549997.7964591921,
+          "low": -633421.9598084165,
+          "high": 1733417.5527268006,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 879.0126839999862,
+          "low": 29.46314255676407,
+          "high": 1728.5622254432083,
+          "n": 3
+        },
+        "area_lower_km2": 325155.9299821639,
+        "area_upper_km2": 774839.6629362203,
+        "endpoint_containment_rate": 0.3333333333333333,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 60.607174432753844,
+          "low": 59.74076518869575,
+          "high": 61.47358367681194,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13836.422552432452,
+          "low": 13836.422552432447,
+          "high": 13836.422552432457,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1673.0942754621274,
+          "low": 1673.0942754621274,
+          "high": 1673.0942754621274,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 27672.845104864904,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 19.044728713488446,
+          "low": 18.27661291479208,
+          "high": 19.812844512184814,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 2189613.8689224413,
+          "low": 1480348.6104461509,
+          "high": 2898879.1273987317,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2453.8665947436534,
+          "low": 2437.133375081004,
+          "high": 2470.599814406303,
+          "n": 3
+        },
+        "area_lower_km2": 1660370.7062918982,
+        "area_upper_km2": 2718857.031552985,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "10vp_regional_noisy",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 32.70933296610948,
+          "lon": 126.58244625994105,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 1",
+          "lat": 28.379461063546785,
+          "lon": 95.35142478267345,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 2",
+          "lat": 29.76315766586569,
+          "lon": 148.25861377725874,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 3",
+          "lat": 22.91268633806078,
+          "lon": 95.87105723121562,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 4",
+          "lat": 15.968858575747198,
+          "lon": 147.05476630949528,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 5",
+          "lat": 45.32050888973676,
+          "lon": 121.05827877380294,
+          "id": "vp5",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 6",
+          "lat": 10.272062723695369,
+          "lon": 99.33442469107857,
+          "id": "vp6",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 7",
+          "lat": 49.22543922143584,
+          "lon": 98.54507708635397,
+          "id": "vp7",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 8",
+          "lat": 27.026746258094185,
+          "lon": 117.49537042961121,
+          "id": "vp8",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 9",
+          "lat": 39.42964324226896,
+          "lon": 98.9882948921967,
+          "id": "vp9",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 50.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 100.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 150.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 10,
+      "layout": "regional",
+      "family": "ipv6",
+      "outlier_count": 1,
+      "jitter_ms": 3,
+      "speed_km_per_ms": 150,
+      "delay_budget_ms": 50
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 47552325.20707351,
+          "low": 41063597.14533894,
+          "high": 54041053.26880808,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2753.6233241094574,
+          "low": 2550.681506715464,
+          "high": 2956.565141503451,
+          "n": 3
+        },
+        "area_lower_km2": 44354958.56224885,
+        "area_upper_km2": 50749691.85189817,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 50.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 50.0,
+          "low": 50.0,
+          "high": 50.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 283364168.6977713,
+          "low": 271026422.48810375,
+          "high": 295701914.9074389,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 8246.928402734928,
+          "low": 8074.05995143624,
+          "high": 8419.796854033615,
+          "n": 3
+        },
+        "area_lower_km2": 277125095.1618368,
+        "area_upper_km2": 289603242.23370576,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 100.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 48.642182611725524,
+          "low": 30.133956984923298,
+          "high": 67.15040823852775,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 102535962.36001341,
+          "low": 65238805.447558664,
+          "high": 139833119.27246815,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 4347.310161580979,
+          "low": 2237.5619850626713,
+          "high": 6457.058338099287,
+          "n": 3
+        },
+        "area_lower_km2": 98174030.15035897,
+        "area_upper_km2": 106897894.56966783,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.9583634930253472,
+          "low": 0.7094543161444193,
+          "high": 1.207272669906275,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 9171.08557715202,
+          "low": 9171.08557715202,
+          "high": 9171.08557715202,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 0.0,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 8.333333333333334
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 9.401331755461406,
+          "low": 8.843679219344684,
+          "high": 9.958984291578128,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 79715089.43020265,
+          "low": 73346322.42156774,
+          "high": 86083856.43883756,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 5638.036029655696,
+          "low": 5593.538305417147,
+          "high": 5682.533753894246,
+          "n": 3
+        },
+        "area_lower_km2": 75265526.54438281,
+        "area_upper_km2": 84164652.31602247,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 4.333333333333333
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "10vp_global_noisy",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 13.38692507945968,
+          "lon": 26.7214664287051,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 1",
+          "lat": 2.2400998617521677,
+          "lon": -177.69976505886473,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 2",
+          "lat": 5.772845990453689,
+          "lon": 168.6018356329663,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 3",
+          "lat": -11.763978708608962,
+          "lon": -174.29853448658872,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 4",
+          "lat": -30.830175445623194,
+          "lon": 160.72210675306002,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 5",
+          "lat": 52.37493199762002,
+          "lon": -9.436720753289876,
+          "id": "vp5",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 6",
+          "lat": -49.96806928715338,
+          "lon": -151.62922020384934,
+          "id": "vp6",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 7",
+          "lat": 74.922548500566,
+          "lon": -156.79585907113764,
+          "id": "vp7",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 8",
+          "lat": -1.2052196354081888,
+          "lon": -32.757575369817516,
+          "id": "vp8",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 9",
+          "lat": 32.019399228339424,
+          "lon": -153.89479706925795,
+          "id": "vp9",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 50.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 100.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 200.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 10,
+      "layout": "global",
+      "family": "ipv4",
+      "outlier_count": 3,
+      "jitter_ms": 3,
+      "speed_km_per_ms": 200,
+      "delay_budget_ms": 50
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 86090221.12123431,
+          "low": 86090221.12123431,
+          "high": 86090221.12123431,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 4055.635794817877,
+          "low": 4055.635794817877,
+          "high": 4055.635794817877,
+          "n": 3
+        },
+        "area_lower_km2": 81787093.70742773,
+        "area_upper_km2": 90393348.5350409,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 0.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 86090221.12123431,
+          "low": 86090221.12123431,
+          "high": 86090221.12123431,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 4055.635794817877,
+          "low": 4055.635794817877,
+          "high": 4055.635794817877,
+          "n": 3
+        },
+        "area_lower_km2": 81787093.70742773,
+        "area_upper_km2": 90393348.5350409,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 0.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 86090221.12123431,
+          "low": 86090221.12123431,
+          "high": 86090221.12123431,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 4055.635794817877,
+          "low": 4055.635794817877,
+          "high": 4055.635794817877,
+          "n": 3
+        },
+        "area_lower_km2": 81787093.70742773,
+        "area_upper_km2": 90393348.5350409,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 4.2513221477843715,
+          "low": 4.2513221477843715,
+          "high": 4.2513221477843715,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 9172.460598839318,
+          "low": 9172.460598839318,
+          "high": 9172.460598839318,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 0.0,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 6.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 10.474274755310894,
+          "low": 10.474274755310894,
+          "high": 10.474274755310894,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 127644457.15182734,
+          "low": 127644457.15182734,
+          "high": 127644457.15182734,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 7147.056082723345,
+          "low": 7147.056082723342,
+          "high": 7147.056082723348,
+          "n": 3
+        },
+        "area_lower_km2": 120978760.58719285,
+        "area_upper_km2": 134310153.71646184,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 4.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "10vp_global_clean",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 13.38692507945968,
+          "lon": 26.7214664287051,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 1",
+          "lat": 2.2400998617521677,
+          "lon": -177.69976505886473,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 2",
+          "lat": 5.772845990453689,
+          "lon": 168.6018356329663,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 3",
+          "lat": -11.763978708608962,
+          "lon": -174.29853448658872,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 4",
+          "lat": -30.830175445623194,
+          "lon": 160.72210675306002,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 5",
+          "lat": 52.37493199762002,
+          "lon": -9.436720753289876,
+          "id": "vp5",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 6",
+          "lat": -49.96806928715338,
+          "lon": -151.62922020384934,
+          "id": "vp6",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 7",
+          "lat": 74.922548500566,
+          "lon": -156.79585907113764,
+          "id": "vp7",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 8",
+          "lat": -1.2052196354081888,
+          "lon": -32.757575369817516,
+          "id": "vp8",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 9",
+          "lat": 32.019399228339424,
+          "lon": -153.89479706925795,
+          "id": "vp9",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 0.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 0.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 250.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 10,
+      "layout": "global",
+      "family": "ipv6",
+      "outlier_count": 0,
+      "jitter_ms": 0,
+      "speed_km_per_ms": 250,
+      "delay_budget_ms": 0
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 944335.8392035192,
+          "low": 944335.8392035192,
+          "high": 944335.8392035192,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 847.3047982710044,
+          "low": 847.3047982710041,
+          "high": 847.3047982710048,
+          "n": 3
+        },
+        "area_lower_km2": 622639.0148594633,
+        "area_upper_km2": 1266032.663547575,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 20.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 20.0,
+          "low": 20.0,
+          "high": 20.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 20778847.56811519,
+          "low": 20778847.56811519,
+          "high": 20778847.56811519,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 3518.549271719475,
+          "low": 3518.549271719475,
+          "high": 3518.549271719475,
+          "n": 3
+        },
+        "area_lower_km2": 19343318.72830031,
+        "area_upper_km2": 22214376.407930065,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 40.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 19.346870196386774,
+          "low": 15.937258618203373,
+          "high": 22.756481774570176,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 1594647.6991678474,
+          "low": 1166121.493246864,
+          "high": 2023173.9050888307,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1334.324070531016,
+          "low": 1037.9699195583855,
+          "high": 1630.6782215036467,
+          "n": 3
+        },
+        "area_lower_km2": 1178401.9873821689,
+        "area_upper_km2": 2010893.4109535257,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 67.77415803374268,
+          "low": 67.77415803374268,
+          "high": 67.77415803374268,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13836.422552432492,
+          "low": 13836.422552432487,
+          "high": 13836.422552432497,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2436.9888643345457,
+          "low": 2436.9888643345457,
+          "high": 2436.9888643345457,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 27672.845104864984,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 22.458866886249627,
+          "low": 22.458866886249616,
+          "high": 22.458866886249638,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 9976060.660303846,
+          "low": 9976060.660303846,
+          "high": 9976060.660303846,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 3670.6922164056273,
+          "low": 3670.6922164056273,
+          "high": 3670.6922164056273,
+          "n": 3
+        },
+        "area_lower_km2": 9007511.081633573,
+        "area_upper_km2": 10944610.238974117,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 1.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "20vp_regional_clean",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 32.41940750860242,
+          "lon": 136.12753172083484,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 1",
+          "lat": 40.13138229520875,
+          "lon": 110.8320431103193,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 2",
+          "lat": 36.1956385628509,
+          "lon": 145.93400175700447,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 3",
+          "lat": 28.113574498532046,
+          "lon": 143.0672438223566,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 4",
+          "lat": 42.202421922719,
+          "lon": 107.96606030236198,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 5",
+          "lat": 42.2153585512183,
+          "lon": 96.16379826530013,
+          "id": "vp5",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 6",
+          "lat": 14.684851247012771,
+          "lon": 111.9325983536267,
+          "id": "vp6",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 7",
+          "lat": 10.338215157671298,
+          "lon": 119.15676200904753,
+          "id": "vp7",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 8",
+          "lat": 33.46987838661925,
+          "lon": 118.80431864137961,
+          "id": "vp8",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 9",
+          "lat": 42.43081882156958,
+          "lon": 130.08154424948748,
+          "id": "vp9",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 10",
+          "lat": 43.280660109998465,
+          "lon": 112.72340637930071,
+          "id": "vp10",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 11",
+          "lat": 32.5331573615713,
+          "lon": 96.39661505090334,
+          "id": "vp11",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 12",
+          "lat": 10.030966421486346,
+          "lon": 125.99649618104092,
+          "id": "vp12",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 13",
+          "lat": 33.03984393619808,
+          "lon": 119.07693127264879,
+          "id": "vp13",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 14",
+          "lat": 13.581022739017854,
+          "lon": 134.00742041871845,
+          "id": "vp14",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 15",
+          "lat": 41.74922013481045,
+          "lon": 138.99058223770527,
+          "id": "vp15",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 16",
+          "lat": 41.64994471215427,
+          "lon": 117.41359104520004,
+          "id": "vp16",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 17",
+          "lat": 12.002445144657383,
+          "lon": 144.6672410769816,
+          "id": "vp17",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 18",
+          "lat": 36.2572214601894,
+          "lon": 128.65378179697666,
+          "id": "vp18",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 19",
+          "lat": 9.009919554338769,
+          "lon": 104.20428701725695,
+          "id": "vp19",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 20.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 40.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 200.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 20,
+      "layout": "regional",
+      "family": "ipv4",
+      "outlier_count": 0,
+      "jitter_ms": 0,
+      "speed_km_per_ms": 200,
+      "delay_budget_ms": 20
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 48.70880864489461,
+          "low": -41.454170138939425,
+          "high": 138.87178742872865,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 0.0,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 50.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 50.0,
+          "low": 50.0,
+          "high": 50.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 39331184.1405027,
+          "low": 38100438.80888849,
+          "high": 40561929.47211691,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 4696.873764223427,
+          "low": 4625.729717546832,
+          "high": 4768.017810900023,
+          "n": 3
+        },
+        "area_lower_km2": 37332974.11688889,
+        "area_upper_km2": 41329394.16411651,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 100.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 48.36717549096695,
+          "low": 39.84314654550843,
+          "high": 56.89120443642547,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 267504.1693470284,
+          "low": -346892.81381250656,
+          "high": 881901.1525065633,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 909.5305082894134,
+          "low": 143.99555569983227,
+          "high": 1675.0654608789946,
+          "n": 3
+        },
+        "area_lower_km2": 110691.38041946002,
+        "area_upper_km2": 424316.95827459666,
+        "endpoint_containment_rate": 0.6666666666666666,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 66.38511279214838,
+          "low": 65.88626304636861,
+          "high": 66.88396253792814,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13836.422552432492,
+          "low": 13836.422552432487,
+          "high": 13836.422552432497,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2437.721274086087,
+          "low": 2437.721274086087,
+          "high": 2437.721274086087,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 27672.845104864984,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 21.060730511138388,
+          "low": 20.51944780518734,
+          "high": 21.602013217089436,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 2495168.200288659,
+          "low": 2306646.0162822222,
+          "high": 2683690.3842950957,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2650.701248848403,
+          "low": 2645.193156709518,
+          "high": 2656.2093409872878,
+          "n": 3
+        },
+        "area_lower_km2": 1985526.6362740619,
+        "area_upper_km2": 3004809.764303256,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 1.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "20vp_regional_noisy",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 32.41940750860242,
+          "lon": 136.12753172083484,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 1",
+          "lat": 40.13138229520875,
+          "lon": 110.8320431103193,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 2",
+          "lat": 36.1956385628509,
+          "lon": 145.93400175700447,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 3",
+          "lat": 28.113574498532046,
+          "lon": 143.0672438223566,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 4",
+          "lat": 42.202421922719,
+          "lon": 107.96606030236198,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 5",
+          "lat": 42.2153585512183,
+          "lon": 96.16379826530013,
+          "id": "vp5",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 6",
+          "lat": 14.684851247012771,
+          "lon": 111.9325983536267,
+          "id": "vp6",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 7",
+          "lat": 10.338215157671298,
+          "lon": 119.15676200904753,
+          "id": "vp7",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 8",
+          "lat": 33.46987838661925,
+          "lon": 118.80431864137961,
+          "id": "vp8",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 9",
+          "lat": 42.43081882156958,
+          "lon": 130.08154424948748,
+          "id": "vp9",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 10",
+          "lat": 43.280660109998465,
+          "lon": 112.72340637930071,
+          "id": "vp10",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 11",
+          "lat": 32.5331573615713,
+          "lon": 96.39661505090334,
+          "id": "vp11",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 12",
+          "lat": 10.030966421486346,
+          "lon": 125.99649618104092,
+          "id": "vp12",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 13",
+          "lat": 33.03984393619808,
+          "lon": 119.07693127264879,
+          "id": "vp13",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 14",
+          "lat": 13.581022739017854,
+          "lon": 134.00742041871845,
+          "id": "vp14",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 15",
+          "lat": 41.74922013481045,
+          "lon": 138.99058223770527,
+          "id": "vp15",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 16",
+          "lat": 41.64994471215427,
+          "lon": 117.41359104520004,
+          "id": "vp16",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 17",
+          "lat": 12.002445144657383,
+          "lon": 144.6672410769816,
+          "id": "vp17",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 18",
+          "lat": 36.2572214601894,
+          "lon": 128.65378179697666,
+          "id": "vp18",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 19",
+          "lat": 9.009919554338769,
+          "lon": 104.20428701725695,
+          "id": "vp19",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 50.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 100.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 150.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 20,
+      "layout": "regional",
+      "family": "ipv6",
+      "outlier_count": 1,
+      "jitter_ms": 3,
+      "speed_km_per_ms": 150,
+      "delay_budget_ms": 50
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 3732374.98351868,
+          "low": 1654617.2939181242,
+          "high": 5810132.673119236,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 329.63090721047746,
+          "low": 138.52116045037693,
+          "high": 520.740653970578,
+          "n": 3
+        },
+        "area_lower_km2": 3032482.609408137,
+        "area_upper_km2": 4432267.357629224,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 50.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 50.0,
+          "low": 50.0,
+          "high": 50.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 116368925.80680771,
+          "low": 107621441.93963568,
+          "high": 125116409.67397974,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 6209.052080171227,
+          "low": 6064.643543912667,
+          "high": 6353.4606164297875,
+          "n": 3
+        },
+        "area_lower_km2": 112206468.68895085,
+        "area_upper_km2": 120531382.92466457,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 100.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 48.36717549096695,
+          "low": 39.84314654550843,
+          "high": 56.89120443642547,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13619651.932444477,
+          "low": 10512036.16419627,
+          "high": 16727267.700692685,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1882.530419246599,
+          "low": -226.13430119069722,
+          "high": 3991.195139683895,
+          "n": 3
+        },
+        "area_lower_km2": 12362843.550598526,
+        "area_upper_km2": 14876460.314290432,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 8.726782567816223,
+          "low": 8.41806380772153,
+          "high": 9.035501327910914,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2851.949460089136,
+          "low": 2851.949460089135,
+          "high": 2851.9494600891376,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 0.0,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 15.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv4",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 9.887696860017629,
+          "low": 9.374670085401162,
+          "high": 10.400723634634096,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 13488205.918196367,
+          "low": 13387506.381191328,
+          "high": 13588905.455201406,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 3571.8697883586647,
+          "low": 3564.0151318764897,
+          "high": 3579.7244448408396,
+          "n": 3
+        },
+        "area_lower_km2": 12229091.465925008,
+        "area_upper_km2": 14747320.370467728,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 11.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "20vp_global_noisy",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 12.629185803353707,
+          "lon": 89.1983894454645,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 1",
+          "lat": 34.15231027110815,
+          "lon": -76.37208145972821,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 2",
+          "lat": 22.73520551889061,
+          "lon": 153.38619331857467,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 60.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 3",
+          "lat": 1.5626483488473106,
+          "lon": 134.62195956451603,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 4",
+          "lat": 40.80154181827017,
+          "lon": -95.13124165726704,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 5",
+          "lat": 40.84507503439095,
+          "lon": -172.38241135439912,
+          "id": "vp5",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 6",
+          "lat": -34.71969995477935,
+          "lon": -69.16844713989796,
+          "id": "vp6",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 7",
+          "lat": -49.70688027909061,
+          "lon": -21.883012304416155,
+          "id": "vp7",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 8",
+          "lat": 15.386439255312135,
+          "lon": -24.189914347333428,
+          "id": "vp8",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 9",
+          "lat": 41.57439392089665,
+          "lon": 49.624653269372516,
+          "id": "vp9",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 10",
+          "lat": 44.536433826622016,
+          "lon": -63.99224915366801,
+          "id": "vp10",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 11",
+          "lat": 12.92620322878367,
+          "lon": -170.85851966681457,
+          "id": "vp11",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 12",
+          "lat": -50.93227005528292,
+          "lon": 22.886156821358753,
+          "id": "vp12",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 13",
+          "lat": 14.25366472784276,
+          "lon": -22.405540760844275,
+          "id": "vp13",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 14",
+          "lat": -38.215517802584884,
+          "lon": 75.3212972861572,
+          "id": "vp14",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 15",
+          "lat": 39.293914109725776,
+          "lon": 107.93835646498002,
+          "id": "vp15",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 16",
+          "lat": 38.968013184764914,
+          "lon": -33.29285861323615,
+          "id": "vp16",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 17",
+          "lat": -43.533629774322634,
+          "lon": 145.09466886751613,
+          "id": "vp17",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 18",
+          "lat": 22.905342438816156,
+          "lon": 40.27929903475638,
+          "id": "vp18",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        },
+        {
+          "name": "VP 19",
+          "lat": -55.26351364351443,
+          "lon": -119.75375770522727,
+          "id": "vp19",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv4",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 3.0,
+          "noise_ms": 1.5
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 50.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 100.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 200.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 20,
+      "layout": "global",
+      "family": "ipv4",
+      "outlier_count": 3,
+      "jitter_ms": 3,
+      "speed_km_per_ms": 200,
+      "delay_budget_ms": 50
+    }
+  },
+  {
+    "data_source": "synthetic",
+    "seed": 42,
+    "rows": [
+      {
+        "strategy": "original",
+        "strategy_config": {
+          "name": "original",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 10321971.22411466,
+          "low": 10321971.22411466,
+          "high": 10321971.22411466,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1166.0988530966472,
+          "low": 1166.0988530966472,
+          "high": 1166.0988530966472,
+          "n": 3
+        },
+        "area_lower_km2": 9235812.053748712,
+        "area_upper_km2": 11408130.394480608,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "fixed",
+        "strategy_config": {
+          "name": "fixed",
+          "simulation_only": false,
+          "delay_ms": 0.0,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 10321971.22411466,
+          "low": 10321971.22411466,
+          "high": 10321971.22411466,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1166.0988530966472,
+          "low": 1166.0988530966472,
+          "high": 1166.0988530966472,
+          "n": 3
+        },
+        "area_lower_km2": 9235812.053748712,
+        "area_upper_km2": 11408130.394480608,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "randomized",
+        "strategy_config": {
+          "name": "randomized",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0.0,
+          "high_ms": 0.0,
+          "mean_ms": 25.0,
+          "std_ms": 10.0,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100,
+          "overrides": {},
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 10321971.22411466,
+          "low": 10321971.22411466,
+          "high": 10321971.22411466,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 1166.0988530966472,
+          "low": 1166.0988530966472,
+          "high": 1166.0988530966472,
+          "n": 3
+        },
+        "area_lower_km2": 9235812.053748712,
+        "area_upper_km2": 11408130.394480608,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 0.0
+      },
+      {
+        "strategy": "full_override",
+        "strategy_config": {
+          "name": "full_override",
+          "simulation_only": true,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "simulation_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 11.808859546326426,
+          "low": 11.808859546326426,
+          "high": 11.808859546326426,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 2851.3896788488296,
+          "low": 2851.389678848828,
+          "high": 2851.389678848831,
+          "n": 3
+        },
+        "area_lower_km2": 0.0,
+        "area_upper_km2": 0.0,
+        "endpoint_containment_rate": 0.0,
+        "infeasible_vps_mean": 11.0
+      },
+      {
+        "strategy": "target_profile",
+        "strategy_config": {
+          "name": "target_profile",
+          "simulation_only": false,
+          "delay_ms": 30,
+          "distribution": "uniform",
+          "low_ms": 0,
+          "high_ms": 50,
+          "mean_ms": 25,
+          "std_ms": 10,
+          "log_mu": 2.5,
+          "log_sigma": 0.4,
+          "default_rtt_ms": 100.0,
+          "overrides": {
+            "vp0": 0.0
+          },
+          "target": null,
+          "use_vpn_reference": true,
+          "profile_override": false,
+          "steps": []
+        },
+        "group": "direct:ipv6",
+        "mode": "delay_only",
+        "repetitions": 3,
+        "added_latency_ms": {
+          "mean": 10.705650832852038,
+          "low": 10.705650832852033,
+          "high": 10.705650832852044,
+          "n": 3
+        },
+        "area_km2": {
+          "mean": 27091715.357662488,
+          "low": 27091715.357662477,
+          "high": 27091715.3576625,
+          "n": 3
+        },
+        "wls_error_km": {
+          "mean": 4509.721891297673,
+          "low": 4509.721891297673,
+          "high": 4509.721891297673,
+          "n": 3
+        },
+        "area_lower_km2": 25375998.96116085,
+        "area_upper_km2": 28807431.75416414,
+        "endpoint_containment_rate": 1.0,
+        "infeasible_vps_mean": 8.0
+      }
+    ],
+    "ci_method": "Student-t 95% CI of paired-run means; null for n<2. Not geographic confidence.",
+    "config": {
+      "schema_version": 1,
+      "title": "20vp_global_clean",
+      "data_source": "synthetic",
+      "seed": 42,
+      "client": {
+        "name": "深圳",
+        "lat": 22.5431,
+        "lon": 114.0579
+      },
+      "vpn": {
+        "name": "新加坡",
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "relay": null,
+      "vps": [
+        {
+          "name": "VP 0",
+          "lat": 12.629185803353707,
+          "lon": 89.1983894454645,
+          "id": "vp0",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 1",
+          "lat": 34.15231027110815,
+          "lon": -76.37208145972821,
+          "id": "vp1",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 2",
+          "lat": 22.73520551889061,
+          "lon": 153.38619331857467,
+          "id": "vp2",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 3",
+          "lat": 1.5626483488473106,
+          "lon": 134.62195956451603,
+          "id": "vp3",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 4",
+          "lat": 40.80154181827017,
+          "lon": -95.13124165726704,
+          "id": "vp4",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 5",
+          "lat": 40.84507503439095,
+          "lon": -172.38241135439912,
+          "id": "vp5",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 6",
+          "lat": -34.71969995477935,
+          "lon": -69.16844713989796,
+          "id": "vp6",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 7",
+          "lat": -49.70688027909061,
+          "lon": -21.883012304416155,
+          "id": "vp7",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 8",
+          "lat": 15.386439255312135,
+          "lon": -24.189914347333428,
+          "id": "vp8",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 9",
+          "lat": 41.57439392089665,
+          "lon": 49.624653269372516,
+          "id": "vp9",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 10",
+          "lat": 44.536433826622016,
+          "lon": -63.99224915366801,
+          "id": "vp10",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 11",
+          "lat": 12.92620322878367,
+          "lon": -170.85851966681457,
+          "id": "vp11",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 12",
+          "lat": -50.93227005528292,
+          "lon": 22.886156821358753,
+          "id": "vp12",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 13",
+          "lat": 14.25366472784276,
+          "lon": -22.405540760844275,
+          "id": "vp13",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 14",
+          "lat": -38.215517802584884,
+          "lon": 75.3212972861572,
+          "id": "vp14",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 15",
+          "lat": 39.293914109725776,
+          "lon": 107.93835646498002,
+          "id": "vp15",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 16",
+          "lat": 38.968013184764914,
+          "lon": -33.29285861323615,
+          "id": "vp16",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 17",
+          "lat": -43.533629774322634,
+          "lon": 145.09466886751613,
+          "id": "vp17",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 18",
+          "lat": 22.905342438816156,
+          "lon": 40.27929903475638,
+          "id": "vp18",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        },
+        {
+          "name": "VP 19",
+          "lat": -55.26351364351443,
+          "lon": -119.75375770522727,
+          "id": "vp19",
+          "base_rtt_ms": null,
+          "reference_rtt_ms": null,
+          "route": "direct",
+          "family": "ipv6",
+          "path_stretch": 1.2,
+          "asymmetry_ms": 0,
+          "processing_ms": 2.0,
+          "jitter_ms": 0.0,
+          "noise_ms": 0.0
+        }
+      ],
+      "strategy": {
+        "name": "original",
+        "simulation_only": false,
+        "delay_ms": 0.0,
+        "distribution": "uniform",
+        "low_ms": 0.0,
+        "high_ms": 0.0,
+        "mean_ms": 25.0,
+        "std_ms": 10.0,
+        "log_mu": 2.5,
+        "log_sigma": 0.4,
+        "default_rtt_ms": 100.0,
+        "overrides": {
+          "vp0": 0.0
+        },
+        "target": null,
+        "use_vpn_reference": true,
+        "profile_override": false,
+        "steps": []
+      },
+      "physical_mode": true,
+      "propagation_km_per_ms": 250.0,
+      "network_km_per_ms": 200.0,
+      "samples": 8,
+      "measurement_statistic": "min",
+      "region_depth": 4
+    },
+    "scenario": {
+      "vp_count": 20,
+      "layout": "global",
+      "family": "ipv6",
+      "outlier_count": 0,
+      "jitter_ms": 0,
+      "speed_km_per_ms": 250,
+      "delay_budget_ms": 0
+    }
+  }
+]

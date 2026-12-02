@@ -1,0 +1,12 @@
+name: full_override
+simulation_only: true
+default_rtt_ms: 100
+overrides:
+  beijing: 75
+  shanghai: 80
+  guangzhou: 65
+  hongkong: 45
+  tokyo: 70
+  singapore: 10
+  los_angeles: 185
+
