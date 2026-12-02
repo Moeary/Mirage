@@ -2,12 +2,14 @@
   "name": "mirage-playground",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@10.33.2",
   "type": "module",
   "scripts": {
     "dev": "vite --port 5173 --strictPort",
     "build": "tsc -b && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test:e2e": "playwright test"
+    "browser:install": "node ./node_modules/@playwright/test/cli.js install chromium",
+    "test:e2e": "node ./node_modules/@playwright/test/cli.js test"
   },
   "dependencies": {
     "react": "^19.1.0",
@@ -25,4 +27,3 @@
     "@playwright/test": "^1.51.1"
   }
 }
-

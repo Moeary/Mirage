@@ -8,6 +8,7 @@ platforms = ["win-64", "linux-64"]
 [dependencies]
 python = ">=3.12,<3.13"
 nodejs = ">=22,<23"
+pnpm = "==10.33.2"
 numpy = ">=2,<3"
 scipy = ">=1.14,<2"
 fastapi = ">=0.115,<1"
@@ -27,16 +28,16 @@ PYTHONPATH = "$PIXI_PROJECT_ROOT/src"
 PYTHONPATH = "%PIXI_PROJECT_ROOT%/src"
 
 [tasks]
+start = { depends-on = ["build", "backend"] }
 backend = "python -m uvicorn backend.api.app:app --host 127.0.0.1 --port 8000"
-frontend-install = { cmd = "npm ci", cwd = "src/frontend" }
-frontend-update = { cmd = "npm install", cwd = "src/frontend" }
-browser-install = { cmd = "npx playwright install chromium", cwd = "src/frontend" }
-frontend = { cmd = "npm run dev -- --host 127.0.0.1", cwd = "src/frontend" }
-build = { cmd = "npm run build", cwd = "src/frontend", depends-on = ["frontend-install"] }
+frontend-install = { cmd = "pnpm install --frozen-lockfile", cwd = "src/frontend" }
+browser-install = { cmd = "pnpm run browser:install", cwd = "src/frontend", depends-on = ["frontend-install"] }
+frontend = { cmd = "pnpm run dev --host 127.0.0.1", cwd = "src/frontend", depends-on = ["frontend-install"] }
+build = { cmd = "pnpm run build", cwd = "src/frontend", depends-on = ["frontend-install"] }
 test = "python -m pytest"
 lint = "ruff check src/backend src/tests"
 experiments = "python -m backend.experiments --output src/experiments/results/baseline"
-smoke = { cmd = "npm run test:e2e", cwd = "src/frontend" }
+smoke = { cmd = "pnpm run test:e2e", cwd = "src/frontend", depends-on = ["build"] }
 geoip-download = "python -m backend.adapters.geoip.download"
 measure = "python -m backend.measurement.collect"
 measure-report = "python -m backend.measurement.report"
@@ -52,4 +53,3 @@ atlas-phase3-report = "python -m backend.measurement.atlas_phase3_report"
 atlas-phase4 = "python -m backend.measurement.atlas_phase4"
 atlas-phase4-public = "python -m backend.measurement.atlas_phase4_public"
 atlas-phase4-report = "python -m backend.measurement.atlas_phase4_report"
-

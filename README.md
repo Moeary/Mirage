@@ -22,15 +22,13 @@ Mirage/
 └── pyproject.toml
 ```
 
-在另一台机器上，先克隆仓库并安装 Pixi，再从项目根目录运行。
+安装 Pixi 后，在项目根目录运行。
 
 ```powershell
-pixi install --locked
-pixi run --locked build
-pixi run --locked backend
+pixi run start
 ```
 
-打开 <http://127.0.0.1:8000>。选择延迟策略、填写每节点采样次数，然后点击 **运行模拟**。合成实验使用仓库内的场景和离线地图。开发时分别执行 `pixi run backend` 和 `pixi run frontend`，前端地址为 <http://127.0.0.1:5173>。
+Pixi 会准备 Python、Node.js 和 pnpm，按锁文件安装前端依赖、构建并启动服务。打开 <http://127.0.0.1:8000>，选择延迟策略、填写每节点采样次数，然后点击 **运行模拟**。合成实验使用仓库内的场景和离线地图。开发时分别执行 `pixi run backend` 和 `pixi run frontend`，前端地址为 <http://127.0.0.1:5173>。
 
 ```powershell
 pixi run --locked test

@@ -11,12 +11,10 @@
 安装 pixi 后，在仓库根目录执行：
 
 ```text
-pixi install --locked
-pixi run build
-pixi run backend
+pixi run start
 ```
 
-打开 <http://127.0.0.1:8000>。`build` 会使用 pixi 中的 Node.js 执行 `npm ci` 并构建 React。Python 与 Node 版本及依赖由 `pixi.toml` / `pixi.lock` 管理；前端包由 `frontend/package-lock.json` 固定。不需要 uv、系统 pip、管理员权限或在线地图瓦片。
+打开 <http://127.0.0.1:8000>。Pixi 通过其锁文件准备 Python、Node.js 和 pnpm。启动任务按 `frontend/pnpm-lock.yaml` 安装前端依赖，构建 React 后启动 FastAPI。
 
 开发时分别在两个终端运行：
 
@@ -25,7 +23,7 @@ pixi run backend
 pixi run frontend
 ```
 
-开发前端为 <http://127.0.0.1:5173>，通过 Vite 代理访问 `/api`。生产构建需在启动后端前生成；更改构建后刷新浏览器即可。完整 API 文档位于 <http://127.0.0.1:8000/docs>。
+开发前端为 <http://127.0.0.1:5173>，通过 Vite 代理访问 `/api`。生产预览可直接使用 `pixi run start`。完整 API 文档位于 <http://127.0.0.1:8000/docs>。
 
 ## 可操作的演示
 
@@ -108,13 +106,12 @@ Target Profile 的 `profile_override=true` 使用 `overrides` 与 `default_rtt_m
 ```text
 pixi run test
 pixi run lint
-pixi run build
 pixi run browser-install
 pixi run smoke
 pixi run experiments
 ```
 
-浏览器验收由 Playwright 自动启动后端／Vite；只需第一次下载 Chromium。Linux 可能需要系统浏览器运行库，可使用已有浏览器依赖或在 CI 的 Playwright 镜像中运行。若本地端口已被占用，先停止已有服务。
+浏览器验收会先构建前端，再由 Playwright 启动后端和 Vite。首次需要下载 Chromium。Linux 可能需要系统浏览器运行库，可使用已有浏览器依赖或在 CI 的 Playwright 镜像中运行。若本地端口已被占用，先停止已有服务。
 
 默认批量套件运行 **16 个 covering scenarios × 5 种基础策略 × 3 次重复**：3/5/10/20 VP、局部/全球地理分布、IPv4/IPv6 标签、0/1/3 异常路径、固定/抖动 RTT、0/20/50ms 预算和 150/200/250km/ms 速度假设。每个 VP 数量都覆盖这些维度，但不是全因子笛卡尔积。导出 `results.csv`、`results.json`、完整重放 `configs.json`、`comparison.svg` 和 `vp-stability.svg`。
 

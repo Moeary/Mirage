@@ -3,6 +3,7 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 src/frontend/node_modules/
+.pnpm-store/
 src/frontend/dist/
 src/frontend/test-results/
 src/frontend/playwright-report/
@@ -19,4 +20,3 @@ src/experiments/results/*
 !src/experiments/results/baseline/**
 !src/experiments/results/phase2/
 !src/experiments/results/phase2/**
-
