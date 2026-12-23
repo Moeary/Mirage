@@ -2,6 +2,18 @@
 
 目录说明：工程资料现位于 `src/`，研究写作位于 `research/`。历史记录中的数据路径以当前 `src/` 为基准；`paper/` 对应 `research/our_paper/`。历史命令和计数保留当时记录。
 
+## 2026-12-23 无源（Source-Free）模型与离线补充实验验证
+
+- 新增无源时延混淆模块 `src/backend/obfuscation/source_free.py` 与离线实验入口 `src/backend/measurement/atlas_phase8_source_free.py`，未修改任何 Phase 3–5 缓存数据文件（公开仓库发布前已将 `atlas_phase3.py`/`atlas_phase6.py` 中的私有服务器 IP 与 Atlas 测量编号移至忽略 Git 的 `experiments/private/atlas/private_targets.json`，其余冻结 Python 模块、快照与全部 Phase 3–5 数据哈希核对一致）。
+- 公开锚点下包络仅使用 Phase 4 6 个训练锚点（$n=49$），拟合得到 `slope=0.011804 ms/km`（$\alpha=1.1804$）、`intercept=0.0 ms`，在 2 个留出验证锚点（$n=16$）上 0/16 违例。
+- 真实 RIPE Atlas 缓存重放（0 次网络请求、0 积分、0 真实注入）：
+  - Phase 5 W2 来源留出（`andnode` / `datawave`）：`SourceFreeGeoBound` 2/2 覆盖、均值 16.893 ms（−32.4% vs Fixed25）；`SourceFreeAnchorBestline` 2/2 覆盖、均值 12.102 ms（−51.6% vs Fixed25），0/10 下界违例；`HybridSourceFreeAware` 全部 4 案例 4/4 覆盖、均值 8.437 ms（−66.3%）。
+  - Phase 5 W1/W2 无源面积扩张（15 ms 均值预算）：`andnode`/`datawave` 四组全部录得 +12.95M 至 +13.91M km² 严格超出 depth=7 网格误差的等成本正增益；`aliyun W1` +1.43M km²；诚实保留 `aliyun W2`（2 VP，KR→上海约 20× 跨境绕路）的 −13.49M km² 负结果，以及 Phase 3 W2 `datawave` 同城探针 `P7292` 的物理超限拒绝（`INFEASIBLE_UNDER_BOUND`）。
+- 合成多 VP 与对抗压力测试（seeds 42/43/44）：100% 无源扩展至 50 VP 达 62.46M km²（2.70× vs Fixed25）；`D_unknown`（n=20, known=0.5）留出面积由 12.55M 提升至 78.93M km²；显式验证异质路径伸展（`U[1.05, 2.5]`）、服务器自定位偏移（100–800 km）、GeoIP 错位（城市/区域/错国家）与缺失（50%/100%）的失效边界。
+- 公开脱敏产出保存于 `src/experiments/results/source_free/`（不含私有服务器 IP），私有完整审计存证于 `src/experiments/private/atlas/phase8_source_free_*/`（忽略 Git）。
+- 新增 10 项单元测试与模型性质测试（`src/tests/test_source_free.py`），覆盖零当前 RTT 泄露、三角不等式理论保证、锚点训练/验证隔离、缺失 GeoIP 安全退化、同城物理超限检测、对抗 GeoIP 错位失效边界与公开产物脱敏检查。
+- `pixi run --locked test`：123 passed；`pixi run --locked lint`：All checks passed。
+
 ## 2026-10-28 目录整理验证
 
 - `backend/`、`frontend/`、`tests/`、`data/`、`experiments/` 迁入 `src/`；缓存目录随工程迁移。

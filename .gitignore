@@ -20,3 +20,5 @@ src/experiments/results/*
 !src/experiments/results/baseline/**
 !src/experiments/results/phase2/
 !src/experiments/results/phase2/**
+!src/experiments/results/source_free/
+!src/experiments/results/source_free/**
